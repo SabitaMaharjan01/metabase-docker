@@ -1,0 +1,11 @@
+# Environment variables
+.env
+
+# Backup files
+backups/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
